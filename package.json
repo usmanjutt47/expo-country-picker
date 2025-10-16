@@ -1,6 +1,6 @@
 {
   "name": "expo-country-picker",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "expo-country-picker is a simple and fast country picker for Expo and React Native apps. It provides a complete list of all countries with flags, names, and country codes. Users can easily search and select any country with a smooth, responsive search experience. Ideal for forms, registration screens, or any app that needs country selection.",
   "homepage": "https://github.com/usmanjutt47/expo-country-picker#readme",
   "bugs": {
