@@ -12,7 +12,7 @@
   },
   "license": "MIT",
   "author": "M.Usman Tariq",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"No tests specified for package\" && exit 0"
@@ -20,13 +20,12 @@
   "files": [
     "index.js",
     "CountryPicker.js",
-    "country.json"
+    "PhoneInput.js",
+    "country-data.js"
   ],
   "peerDependencies": {
     "react": ">=16.8.0",
     "react-native": ">=0.60.0"
   },
-  "dependencies": {
-    "country-flag-emoji": "^1.0.3"
-  }
+  "dependencies": {}
 }
